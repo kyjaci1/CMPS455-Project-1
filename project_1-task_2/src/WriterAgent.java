@@ -1,9 +1,7 @@
-import java.util.Random;
 
 class WriterAgent extends Thread {
     private final int id;
     private final Shared s;
-    private final Random rng = new Random();
 
     public WriterAgent(int id, Shared s) {
         this.id = id;
@@ -12,7 +10,7 @@ class WriterAgent extends Thread {
 
     // Simulated writing work.
     private void doWriteWork() throws InterruptedException {
-        Thread.sleep(80 + rng.nextInt(200));
+        Thread.sleep(200);
     }
 
     @Override

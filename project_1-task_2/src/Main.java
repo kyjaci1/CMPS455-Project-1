@@ -22,11 +22,11 @@ public class Main {
         // User inputs: R readers, W writers, N readers per batch.
         int R = readPositiveInt(scanner, "Enter R (number of readers): ");
         int W = readPositiveInt(scanner, "Enter W (number of writers): ");
-        int N = readPositiveInt(scanner, "Enter N (max concurrent readers per batch): ");
+        int N = readPositiveInt(scanner, "Enter N (max readers per batch): ");
 
         // If N > R, the first batch is smaller and readers finish first.
         if (N > R) {
-            System.out.println("Note: N > R, so the reader batch will be size R and then terminate (readers complete).");
+            System.out.println("N > R, so the reader batch will be size R and then terminate (readers complete).");
         }
 
         Shared shared = new Shared(R, W, N);

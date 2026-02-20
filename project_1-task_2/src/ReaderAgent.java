@@ -1,9 +1,7 @@
-import java.util.Random;
 
 class ReaderAgent extends Thread {
     private final int id;
     private final Shared s;
-    private final Random rng = new Random();
 
     public ReaderAgent(int id, Shared s) {
         this.id = id;
@@ -12,7 +10,7 @@ class ReaderAgent extends Thread {
 
     // Simulated read latency.
     private void doReadWork() throws InterruptedException {
-        Thread.sleep(50 + rng.nextInt(200));
+        Thread.sleep(200);
     }
 
     @Override
