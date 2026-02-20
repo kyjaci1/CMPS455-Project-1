@@ -10,7 +10,7 @@ class WriterAgent extends Thread {
         this.s = s;
     }
 
-    // Simulated coordination latency (represents "writing" work).
+    // Simulated writing work.
     private void doWriteWork() throws InterruptedException {
         Thread.sleep(80 + rng.nextInt(200));
     }

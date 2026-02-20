@@ -12,7 +12,7 @@ class ReaderAgent extends Thread {
 
     // Simulated read latency.
     private void doReadWork() throws InterruptedException {
-        Thread.sleep(50 + rng.nextInt(150));
+        Thread.sleep(50 + rng.nextInt(200));
     }
 
     @Override
